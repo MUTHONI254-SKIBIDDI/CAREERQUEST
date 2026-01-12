@@ -1,0 +1,7 @@
+{
+  "name": "CareerQuest: Future Explorer",
+  "description": "A gamified Duolingo-style platform for children and teens to explore careers through interactive 3D-styled challenges and AI-powered scenarios.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
